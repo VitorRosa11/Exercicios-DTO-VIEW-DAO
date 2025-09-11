@@ -4,6 +4,8 @@
  */
 package Exercicio2;
 
+import Exercicio2.FuncionarioDAO;
+import Exercicio2.FuncionarioDTO;
 import javax.swing.JOptionPane;
 
 /**
@@ -119,7 +121,12 @@ public class FuncionarioVIEW extends javax.swing.JFrame {
     }// </editor-fold>//GEN-END:initComponents
 
     private void txtNomeActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtNomeActionPerformed
-         try {
+        
+    
+    }//GEN-LAST:event_txtNomeActionPerformed
+
+    private void btnCadastrarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnCadastrarActionPerformed
+        try {
         String nome = txtNome.getText();
         String cargo = txtCargo.getText();
         double salario = Double.parseDouble(txtSalario.getText());
@@ -131,11 +138,7 @@ public class FuncionarioVIEW extends javax.swing.JFrame {
         JOptionPane.showMessageDialog(this, "Funcionário cadastrado com sucesso!");
     } catch (Exception e) {
         JOptionPane.showMessageDialog(this, "Erro ao cadastrar: " + e.getMessage());
-    }
-    }//GEN-LAST:event_txtNomeActionPerformed
-
-    private void btnCadastrarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnCadastrarActionPerformed
-        // TODO add your handling code here:
+    }                        
     }//GEN-LAST:event_btnCadastrarActionPerformed
 
     /**
@@ -174,3 +177,4 @@ public class FuncionarioVIEW extends javax.swing.JFrame {
     private javax.swing.JTextField txtSalario;
     // End of variables declaration//GEN-END:variables
 }
+
